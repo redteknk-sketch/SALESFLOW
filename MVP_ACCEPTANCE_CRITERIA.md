@@ -1,0 +1,5 @@
+- Product CRUD
+- Customer CRUD
+- Quote CRUD
+- PDF generation
+- Outlook draft

@@ -1,0 +1,3 @@
+# SalesFlow
+
+MVP repository skeleton.
